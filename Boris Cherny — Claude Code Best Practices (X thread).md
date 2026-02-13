@@ -192,19 +192,6 @@ Source: https://code.claude.com/docs/en/terminal-config
 
 ---
 
-## Suggested setup for *this* repo (Blink_NirOS)
-
-- Treat the repo root as the Obsidian vault.
-- Keep `.obsidian/` out of git (already in `.gitignore`).
-- **PR-only workflow:** no direct commits to `main`.
-- Prefer worktrees when doing multiple edits or research in parallel.
-- Keep `CLAUDE.md` in `.claude/` and maintain it aggressively:
-  - rules about PR-only
-  - where to store docs
-  - any conventions for Daily Notes / Weekly Reports
-
----
-
 ## Sources
 
 - Boris Cherny X thread: https://x.com/bcherny/status/2017742741636321619
